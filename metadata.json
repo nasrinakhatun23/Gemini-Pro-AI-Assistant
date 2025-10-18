@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pro AI Assistant",
+  "description": "A smart personal AI assistant powered by Gemini Pro that understands text and images, and can generate content and code. Built for the 'Explore Gemini Pro' hackathon.",
+  "requestFramePermissions": []
+}
